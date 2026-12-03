@@ -1,5 +1,5 @@
 {
-  "name": "konrad-wislo-handwerk",
+  "name": "konrad-wcislo-handwerk",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -7,6 +7,6 @@
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
     "preview": "node scripts/serve.mjs --dist",
-    "check": "node --check app.js && node --check site-config.js && node --check scripts/serve.mjs && node --check scripts/build.mjs"
+    "check": "node --check app.js && node --check scripts/serve.mjs && node --check scripts/build.mjs"
   }
 }

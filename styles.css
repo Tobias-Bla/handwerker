@@ -7,3 +7,19 @@
 /* Lesbare Fließtexte und Formularfelder auf allen Bildschirmgrößen. */
 .services p,.steps p,.about-copy>p:not(.eyebrow),.section-heading>p,.contact-grid>div>p:not(.eyebrow):not(.draft-note),details p,input,textarea{font-size:16px}
 label,.form-hint,.hero-note,.signature-caption,.service-tag,.section-footnote,.contact-grid>div>p.draft-note,.footer-main p,.text-link{font-size:14px}
+
+.services {
+  gap: 1px;
+  background: var(--line);
+}
+.services article { border: 0; }
+.services p { margin-bottom: 0; }
+.contact-details { font-style: normal; }
+.contact-details a { width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.contact-details a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.contact-address { margin: 18px 0 0; }
+#legal-content a { color: #785b30; font-size: 16px; }
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .services { grid-template-columns: repeat(2, 1fr); }
+}

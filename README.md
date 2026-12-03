@@ -1,4 +1,4 @@
-# Konrad Wislo – Arbeiten rund ums Haus
+# Konrad Wcislo – Arbeiten rund ums Haus
 
 Responsive Website im Gold-/Dunkelgrün-Farbsystem der Visitenkarte. Aufbau und klare Nutzerführung sind durch die lokalen Projekte Mattmeister und Cheercamp inspiriert. Eigenständige Umsetzung ohne Framework oder externe Laufzeit-Abhängigkeiten; Node.js 22 genügt.
 
@@ -20,14 +20,11 @@ npm run preview
 
 ## Vor der Veröffentlichung
 
-- Namen bestätigen: aus der Karte vorläufig als „Konrad Wislo“ gelesen.
-- Telefonnummer, E-Mail, Einsatzgebiet und Geschäftsanschrift in `site-config.js` eintragen. Derzeit werden keine fiktiven Kontaktdaten angezeigt.
-- Leistungsbeschreibungen mit dem Betrieb abstimmen.
 - Impressum und Datenschutzhinweise in `app.js` anhand der tatsächlichen Unternehmens- und Hostingangaben vervollständigen und prüfen. Aktuell ausdrücklich Entwürfe.
 - Entwurfshinweise und `noindex, nofollow` erst nach Fertigstellung entfernen.
 - Optional Stimmungsbilder durch echte Arbeitsfotos mit Nutzungsfreigabe ersetzen. Es werden keine Beispielbilder als ausgeführte Kundenprojekte ausgegeben.
 
-Das Anfrageformular ist bewusst serverlos: Ohne E-Mail wird eine Textdatei heruntergeladen. Mit hinterlegter E-Mail öffnet es einen vorausgefüllten Entwurf im E-Mail-Programm; versendet wird erst dort. Keine Kontaktformulardaten werden an einen Webserver geschickt oder dauerhaft im Browser gespeichert. Für einen direkten serverseitigen Versand ist ein eigener Endpunkt erforderlich.
+Leistungen und Kontaktdaten stammen von der Visitenkarte und stehen in `index.html`. Das Formular öffnet einen vorausgefüllten Entwurf im E-Mail-Programm. Besucher versenden ihre Nachricht dort selbst.
 
 ## Vercel
 

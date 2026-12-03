@@ -9,7 +9,7 @@ const server = http.createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
     const relative = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
     const target = path.resolve(root, relative);
-    const allowed = ['index.html', 'styles.css', 'app.js', 'site-config.js'].includes(relative) || relative.startsWith('assets/');
+    const allowed = ['index.html', 'styles.css', 'app.js'].includes(relative) || relative.startsWith('assets/');
     if (!allowed || !target.startsWith(root + path.sep)) { res.writeHead(404); res.end('Nicht gefunden'); return; }
     const data = await readFile(target);
     res.writeHead(200, { 'Content-Type': mime[path.extname(target)] || 'application/octet-stream', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
